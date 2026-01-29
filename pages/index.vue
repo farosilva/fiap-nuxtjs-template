@@ -7,9 +7,12 @@
 
 <script setup>
 useHead({
-  title: 'Home',
+  title: 'Home - by @farosilva',
   meta: [
-    { name: 'description', content: 'Página inicial da landing page.' }
+    { name: 'description', content: 'Crie experiências incríveis com Vue.js, Vite e Tailwind CSS' },
+    { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+    { charset: 'utf-8' },
+    { name: 'author', content: 'farosilva' }
   ]
 })
 </script>
