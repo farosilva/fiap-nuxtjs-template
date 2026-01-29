@@ -1,5 +1,5 @@
 <template>
-  <header class="bg-blue-600 text-white shadow-lg">
+  <header class="bg-gradient-to-r from-green-900 to-yellow-800 text-white shadow-lg">
     <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
       <!-- Logo -->
       <div class="text-2xl font-bold">
